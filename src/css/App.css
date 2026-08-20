@@ -1,0 +1,33 @@
+/* =========================
+   APPLICATION LAYOUT
+   ========================= */
+
+.app-layout {
+    min-height: 100vh;
+}
+
+
+/* =========================
+   MAIN CONTENT
+   ========================= */
+
+.main-content {
+    margin-left: 240px;
+    width: calc(100% - 240px);
+    min-height: 100vh;
+    box-sizing: border-box;
+}
+
+
+/* =========================
+   TABLET / SMALL SCREEN
+   ========================= */
+
+@media (max-width: 768px) {
+
+    .main-content {
+        margin-left: 70px;
+        width: calc(100% - 70px);
+    }
+
+}

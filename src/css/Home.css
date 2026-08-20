@@ -1,0 +1,593 @@
+/* =========================================
+   HOME DASHBOARD
+========================================= */
+
+.home-container {
+    padding: 42px;
+    min-height: 100vh;
+
+    background:
+            radial-gradient(
+                    circle at 10% 20%,
+                    rgba(37, 99, 235, 0.08),
+                    transparent 25%
+            ),
+            radial-gradient(
+                    circle at 90% 80%,
+                    rgba(20, 184, 166, 0.08),
+                    transparent 25%
+            ),
+            #f5f8fd;
+}
+
+
+/* =========================================
+   HERO
+========================================= */
+
+.welcome-card {
+    position: relative;
+    overflow: hidden;
+
+    min-height: 300px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    padding: 50px 60px;
+
+    border-radius: 28px;
+
+    color: white;
+
+    background:
+            linear-gradient(
+                    120deg,
+                    #111827 0%,
+                    #172554 48%,
+                    #1e3a8a 100%
+            );
+
+    box-shadow:
+            0 20px 50px rgba(15, 23, 42, 0.20);
+}
+
+
+/* Decorative circle */
+
+.welcome-card::before {
+    content: "";
+
+    position: absolute;
+
+    width: 360px;
+    height: 360px;
+
+    border-radius: 50%;
+
+    background: rgba(59, 130, 246, 0.12);
+
+    right: -120px;
+    top: -170px;
+}
+
+
+/* Second decorative circle */
+
+.welcome-card::after {
+    content: "";
+
+    position: absolute;
+
+    width: 220px;
+    height: 220px;
+
+    border-radius: 50%;
+
+    background: rgba(45, 212, 191, 0.08);
+
+    left: -100px;
+    bottom: -120px;
+}
+
+
+/* Hero title */
+
+.welcome-card h1 {
+    position: relative;
+    z-index: 2;
+
+    margin: 0 0 18px;
+
+    font-size: 44px;
+
+    font-weight: 700;
+
+    letter-spacing: -1px;
+}
+
+
+/* Hero description */
+
+.welcome-card p {
+    position: relative;
+    z-index: 2;
+
+    max-width: 720px;
+
+    margin: 0;
+
+    font-size: 18px;
+
+    line-height: 1.8;
+
+    color: #dbeafe;
+}
+
+
+/* =========================================
+   BUTTONS
+========================================= */
+
+.hero-buttons {
+    position: relative;
+    z-index: 3;
+
+    display: flex;
+
+    gap: 16px;
+
+    margin-top: 30px;
+
+    flex-wrap: wrap;
+}
+
+
+.primary-btn,
+.secondary-btn {
+    border: none;
+
+    padding: 14px 27px;
+
+    border-radius: 12px;
+
+    font-size: 15px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.3s ease;
+}
+
+
+.primary-btn {
+    background: white;
+
+    color: #172554;
+
+    box-shadow:
+            0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+
+.primary-btn:hover {
+    transform: translateY(-3px);
+
+    background: #eef4ff;
+}
+
+
+.secondary-btn {
+    background: #2dd4bf;
+
+    color: #073b4c;
+
+    box-shadow:
+            0 8px 20px rgba(45, 212, 191, 0.20);
+}
+
+
+.secondary-btn:hover {
+    transform: translateY(-3px);
+
+    background: #5eead4;
+}
+
+
+/* =========================================
+   STATISTICS
+========================================= */
+
+.dashboard {
+    display: flex;
+
+    justify-content: center;
+
+    align-items: stretch;
+
+    gap: 22px;
+
+    margin-top: 35px;
+
+    width: 100%;
+}
+
+
+/* =========================================
+   STAT CARDS
+========================================= */
+
+.card {
+    position: relative;
+
+    width: 240px;
+
+    min-height: 145px;
+
+    padding: 22px;
+
+    border-radius: 18px;
+
+    background: white;
+
+    border: 1px solid #e5eaf1;
+
+    box-shadow:
+            0 8px 25px rgba(15, 23, 42, 0.08);
+
+    cursor: pointer;
+
+    transition: 0.3s ease;
+
+    overflow: hidden;
+
+    text-align: center;
+}
+
+
+.card:hover {
+    transform: translateY(-7px);
+
+    box-shadow:
+            0 16px 35px rgba(15, 23, 42, 0.14);
+}
+
+
+/* Decorative circle */
+
+.card::after {
+    content: "";
+
+    position: absolute;
+
+    width: 90px;
+    height: 90px;
+
+    border-radius: 50%;
+
+    right: -40px;
+    bottom: -40px;
+
+    opacity: 0.08;
+}
+
+
+/* =========================================
+   PATIENT CARD
+========================================= */
+
+.patient-card {
+    border-top: 4px solid #4361ee;
+}
+
+
+.patient-card::after {
+    background: #4361ee;
+}
+
+
+.patient-card .icon {
+    color: #4361ee;
+}
+
+
+/* =========================================
+   DOCTOR CARD
+========================================= */
+
+.doctor-card {
+    border-top: 4px solid #2a9d8f;
+}
+
+
+.doctor-card::after {
+    background: #2a9d8f;
+}
+
+
+.doctor-card .icon {
+    color: #2a9d8f;
+}
+
+
+/* =========================================
+   APPOINTMENT CARD
+========================================= */
+
+.appointment-card {
+    border-top: 4px solid #f97316;
+}
+
+
+.appointment-card::after {
+    background: #f97316;
+}
+
+
+.appointment-card .icon {
+    color: #f97316;
+}
+
+
+/* =========================================
+   CARD CONTENT
+========================================= */
+
+.icon {
+    font-size: 34px;
+
+    margin-bottom: 6px;
+}
+
+
+.card h2 {
+    margin: 0;
+
+    font-size: 18px;
+
+    color: #1e293b;
+}
+
+
+.card h1 {
+    margin: 7px 0 1px;
+
+    font-size: 34px;
+
+    color: #0f172a;
+}
+
+
+.card p {
+    margin: 0;
+
+    color: #64748b;
+
+    font-size: 13px;
+}
+
+
+/* =========================================
+   ABOUT SECTION
+========================================= */
+
+.about-section {
+    margin-top: 45px;
+
+    padding: 45px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 60px;
+
+    background: white;
+
+    border-radius: 24px;
+
+    border: 1px solid #e5eaf1;
+
+    box-shadow:
+            0 10px 30px rgba(15, 23, 42, 0.07);
+}
+
+
+/* =========================================
+   HOSPITAL IMAGE
+========================================= */
+
+.about-image {
+    flex: 1;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+}
+
+
+.about-image img {
+    width: 350px;
+
+    max-width: 100%;
+
+    border-radius: 20px;
+
+    filter:
+            drop-shadow(
+                    0 15px 25px rgba(15, 23, 42, 0.15)
+            );
+
+    animation:
+            hospitalFloat 5s ease-in-out infinite;
+}
+
+
+/* =========================================
+   ABOUT TEXT
+========================================= */
+
+.about-text {
+    flex: 1;
+
+    max-width: 560px;
+}
+
+
+.about-text h2 {
+    margin-bottom: 18px;
+
+    font-size: 30px;
+
+    color: #172554;
+}
+
+
+.about-text p {
+    font-size: 16px;
+
+    line-height: 1.8;
+
+    color: #64748b;
+}
+
+
+/* =========================================
+   FEATURES
+========================================= */
+
+.features {
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 14px;
+
+    margin-top: 25px;
+}
+
+
+.feature {
+    padding: 16px;
+
+    border-radius: 13px;
+
+    background: #f8fafc;
+
+    border: 1px solid #e8edf4;
+
+    color: #334155;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    transition: 0.3s ease;
+}
+
+
+.feature:hover {
+    transform: translateY(-4px);
+
+    background: #172554;
+
+    color: white;
+
+    border-color: #172554;
+
+    box-shadow:
+            0 8px 20px rgba(23, 37, 84, 0.18);
+}
+
+
+/* =========================================
+   IMAGE ANIMATION
+========================================= */
+
+@keyframes hospitalFloat {
+
+    0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-9px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+
+}
+
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 1000px) {
+
+    .dashboard {
+        flex-wrap: wrap;
+    }
+
+    .about-section {
+        flex-direction: column;
+
+        text-align: center;
+    }
+
+    .about-text {
+        max-width: 700px;
+    }
+
+}
+
+
+@media (max-width: 700px) {
+
+    .home-container {
+        padding: 20px;
+    }
+
+    .welcome-card {
+        padding: 40px 25px;
+    }
+
+    .welcome-card h1 {
+        font-size: 32px;
+    }
+
+    .welcome-card p {
+        font-size: 16px;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .dashboard {
+        flex-direction: column;
+
+        align-items: center;
+    }
+
+    .card {
+        width: min(100%, 300px);
+    }
+
+    .about-section {
+        padding: 30px 20px;
+    }
+
+    .features {
+        grid-template-columns: 1fr;
+    }
+
+}

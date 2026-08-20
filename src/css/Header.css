@@ -1,0 +1,28 @@
+header{
+    background:linear-gradient(90deg,#0d6efd,#084298);
+    color:white;
+    padding:20px 40px;
+    box-shadow:0 5px 15px rgba(0,0,0,.2);
+}
+
+.header-content{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:20px;
+}
+
+.hospital-logo{
+    font-size:65px;
+    color:#fff;
+}
+
+header h1{
+    margin:0;
+    font-size:34px;
+}
+
+header p{
+    margin-top:5px;
+    color:#d9e9ff;
+}
